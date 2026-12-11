@@ -6,7 +6,7 @@ class Error:
      
     def divide(self):
       try:
-        z=x/y
+        z=self.x/self.y
       except  Exception:
         print("cannot divide by zero")
       else:
